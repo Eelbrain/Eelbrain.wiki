@@ -1,3 +1,5 @@
+Help for writing epoch definitions.
+
 # Processing sequence
 
 Below is a list of processing steps from loading events to loading epoch data, for different types of epochs. Arrows to methods indicate `MneExperiment` methods which can be used to load data at that stage.
