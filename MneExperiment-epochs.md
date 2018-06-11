@@ -27,7 +27,7 @@ Secondary epoch (with `base` parameter):
 
 Super-epoch (with `sub` parameter):
 
-1. Load events (using `e.load_selected_events()` for each `sub`-epoch). A new variable `“epoch”` is added whith the name of the sub-epoch from which each event stems.
+1. Load events (using `e.load_selected_events()` for each `sub`-epoch). A new `Factor` `“epoch”` is added with the name of the sub-epoch from which each event stems.
 3. Shift trigger position (`i_start`) by  `trigger_shift`
 4. Add variables from `vars` (-> `e.load_selected_events()`)
 3. Load MEG data for epochs
