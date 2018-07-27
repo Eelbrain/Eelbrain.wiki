@@ -79,3 +79,22 @@ a0   b1   R00   R15   1.919    c1     c2
 a1   b0   R00   R30   1.326    c1     c1  
 a1   b1   R00   R45   2.0916   c1     c2  
 ```
+
+Multiple Datasets containing the same variables can be combined using the `combine()` function:
+
+```
+>>> ds0 = ds.sub("rm == 'R00'")
+>>> ds1 = ds.sub("rm == 'R01'")
+>>> ds10 = combine([ds1, ds0])
+>>> print(ds10)
+A    B    rm    ind   Y          YBin   YCat
+--------------------------------------------
+a0   b0   R01   R01   1.8942     c1     c1  
+a0   b1   R01   R16   0.77832    c1     c3  
+a1   b0   R01   R31   -0.85264   c2     c1  
+a1   b1   R01   R46   1.0406     c1     c2  
+a0   b0   R00   R00   2.0977     c1     c1  
+a0   b1   R00   R15   1.919      c1     c2  
+a1   b0   R00   R30   1.326      c1     c1  
+a1   b1   R00   R45   2.0916     c1     c2  
+```
