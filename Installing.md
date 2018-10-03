@@ -1,4 +1,4 @@
-The recommended way to use Eelbrain is with [Continuum Analytics' Anaconda](https://www.anaconda.com/download/>), using a [Conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html).
+The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](https://www.anaconda.com/download), using a dedicated [Conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html).
 
 # Stable version
 
