@@ -4,3 +4,5 @@ SciPy recently issues a lot of deprecation warnings: `FutureWarning: Using a non
 >>> import warnings
 >>> warnings.filterwarnings('ignore', category=FutureWarning)
 ```
+
+(To permanently suppress them, add these lines to an iPython startup script)
