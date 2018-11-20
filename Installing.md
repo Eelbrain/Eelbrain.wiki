@@ -1,15 +1,23 @@
+[![Anaconda-Server Badge](https://anaconda.org/christianbrodbeck/eelbrain/badges/version.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
+[![Anaconda-Server Badge](https://anaconda.org/christianbrodbeck/eelbrain/badges/platforms.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
+
 The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](https://www.anaconda.com/download), using a dedicated [Conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html).
 
 # Stable version
 
-Eelbrain 0.28 with Python 3 environment from `conda-forge` (semi-stable):
+## Through a command-line
 
 `$ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck eelbrain "vtk>8.1.0"`
 
-Eelbrain 0.27 with Python 2:
 
-`$ conda create -n eelbrain -c defaults -c conda-forge -c christianbrodbeck eelbrain`
+## Windows
 
+On **Windows** only, I had to install `pyqy5` and `mayavi` with `pip` to get the mne-python GUIs to work:
+
+```
+pip install pyqt5
+pip install mayavi
+```
 
 ## Optional extensions
 
