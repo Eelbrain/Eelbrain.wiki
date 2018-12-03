@@ -35,7 +35,11 @@ Change the way the markers are combined. The default (`Transform`) is to use the
 - `Digitizer Head Shape`: *.hsp file from the head shape digitizer
 - `Digitizer Fiducials`: *.elp file from the head shape digitizer
 
-## 5. Events
+## 7. Exclude markers
+
+If a marker is bad even after combining pre- and post-markers, it can be turned off here.
+
+## 6. Events
 
 Select the appropriate settings for extracting events from the data file.
 
@@ -45,7 +49,7 @@ Select the appropriate settings for extracting events from the data file.
 
 Use the `Find Events` button to test the settings.
 
-## 6. Save
+## 7. Save
 
 Once all settings are correct, use the `Save FIFF...` button to save. Once saving is in progress, you can use the `Clear All` button and move on to the next participant.
 
