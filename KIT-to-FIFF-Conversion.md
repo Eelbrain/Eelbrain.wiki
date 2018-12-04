@@ -1,12 +1,12 @@
 The `kit2fiff` conversion utility is part of MNE-Python. It can be started from a bash terminal (Linux) with:
 
-```
+```bash
 $ mne kit2fiff
 ```
 
 Or from a Python session (Windows and Linux):
 
-```
+```python
 >>> import mne
 >>> mne.gui.kit2fiff()
 ```

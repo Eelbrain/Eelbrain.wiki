@@ -1,12 +1,12 @@
 There are some test datasets with simulated data, which can be used to experiment with different functionalities:
 
-```
+```python
 >>> ds = datasets.get_uts()
 ```
 
 In order to find out what a Dataset contains, use `ds.head()` to see the first 10 cases, or just look at the "official" string representation by typing the Dataset's name:
 
-```
+```python
 >>> ds.head()
 A    B    rm    ind   Y          YBin   YCat
 --------------------------------------------
@@ -28,14 +28,14 @@ a0   b0   R09   R09   2.6804     c2     c3
 
 The latter also lists the `'uts':Vnd` which is not visible in the table. The reason it is not visible is because it is an `NDVar`, i.e. a multidimensional variable, so there is no simple way of fitting it into a 2d table. Examine its content by retrieving it from the Dataset:
 
-```
+```python
 >>> ds['uts']
 <NDVar 'uts': 60 case, 100 time>
 ```
 
 In addition to retrieving variables by name, individual cases (rows) can be retrieved as dictionaries:
 
-```
+```python
 >>> ds[0]
 {'A': 'a0',
  'B': 'b0',
@@ -49,7 +49,7 @@ In addition to retrieving variables by name, individual cases (rows) can be retr
 
 A subset of rows can be accessed using arrays: 
 
-```
+```python
 >>> ds['rm'] == 'R00'
 array([ True, False, False, False, False, False, False, False, False,
        False, False, False, False, False, False,  True, False, False,
@@ -70,7 +70,7 @@ a1   b1   R00   R45   2.0916   c1     c2
 
 The Dataset.sub() method allows writing the index expression as code string, thus the following code has the same effect as the above but is more readable (especially when multiple variables are involved):
 
-```
+```python
 >>> print(ds.sub("rm == 'R00'"))
 A    B    rm    ind   Y        YBin   YCat
 ------------------------------------------
@@ -82,7 +82,7 @@ a1   b1   R00   R45   2.0916   c1     c2
 
 Multiple Datasets containing the same variables can be combined using the `combine()` function:
 
-```
+```python
 >>> ds0 = ds.sub("rm == 'R00'")
 >>> ds1 = ds.sub("rm == 'R01'")
 >>> ds10 = combine([ds1, ds0])

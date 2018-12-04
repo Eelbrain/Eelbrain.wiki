@@ -7,7 +7,9 @@ The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](http
 
 ## Through a command-line
 
-`$ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck eelbrain "vtk>8.1.0"`
+```bash
+$ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck eelbrain "vtk>8.1.0"
+```
 
 
 ## Windows
@@ -31,12 +33,18 @@ pip install mayavi
 
 After cloning the repository (and changing into its root folder), generate the development environment with 
 
-`$ conda env create --file=env-dev.yml`
+```bash
+$ conda env create --file=env-dev.yml
+```
 
 Then, install Eelbrain into this environment with
 
-`$ pip install -e .`
+```bash
+$ pip install -e .
+```
 
 Finally, fix the `$ eelbrain` command to use the framework build of Python
 
-`$ ./fix-bin`
+```bash
+$ ./fix-bin
+```
