@@ -51,7 +51,10 @@ Use the `Find Events` button to test the settings.
 
 ## 7. Save
 
-Once all settings are correct, use the `Save FIFF...` button to save. Once saving is in progress, you can use the `Clear All` button and move on to the next participant.
+Once all settings are correct, use the `Save FIFF...` button to save. Once saving is in progress, you can move on:
+
+- If the same subject has multiple raw files, just switch the `Data` in panel 4 and save again.
+- To move to the next subject, use the `Clear All` button to reset the data files (event settings will stay).
 
 
 # Defective Markers
