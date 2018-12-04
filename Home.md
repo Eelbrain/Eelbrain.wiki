@@ -1,6 +1,5 @@
-Welcome to the Eelbrain wiki!
+Summary pages:
 
-For Wiki topics see the contents on the right.
+- [[MNE-Pipeline]]
 
-The main documentation for Eelbrain is at http://eelbrain.readthedocs.io/.
-
+For more Wiki topics see the contents on the right. The main documentation for Eelbrain is at http://eelbrain.readthedocs.io/.
