@@ -1,3 +1,5 @@
+Workshop held in the context of [Winter Storm 2019](https://languagescience.umd.edu/ws2019).
+ 
 This workshop will introduce the Eelbrain pipeline for analyzing MEG data. We will analyze data from an MEG experiment based on an N400 paradigm using visually presented word pairs.
 
 If you are planning to attend and have not done so, please send me an email so I can send you updates.
