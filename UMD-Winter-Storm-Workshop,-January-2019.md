@@ -15,6 +15,7 @@ For sessions 2 and following:
 
 - Make sure you have Anaconda installed, it can be downloaded from [here](https://www.anaconda.com/download) (prefer the 3.x version, but that is not crucial).
 - Make sure you have a good Python editor; [Pycharm](https://www.jetbrains.com/pycharm/download) is good (Community edition), but on Windows VSCode which is installed by Anaconda is also sufficient.
+- Install the required Python packages as described in [[Installing]].
 - Check back soon for information on how to download the MEG data we'll work with.
 
 
