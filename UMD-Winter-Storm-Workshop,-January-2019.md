@@ -2,12 +2,25 @@ Workshop held in the context of [Winter Storm 2019](https://languagescience.umd.
  
 This workshop will introduce the Eelbrain pipeline for analyzing MEG data. We will analyze data from an MEG experiment based on an N400 paradigm using visually presented word pairs.
 
-If you are planning to attend and have not done so, please send me an email so I can send you updates.
+If you are planning to attend and have not done so, please send me an email so I can keep you updated (also feel free to email me if you have any questions or concerns).
+
+
+# Preparation
+
+First session (1/15)
+
+- All you need is a Python interpreter and terminal. If unsure, install Anaconda as described below.
+
+For sessions 2 and following:
+
+- Make sure you have Anaconda installed, it can be downloaded from [here](https://www.anaconda.com/download) (prefer the 3.x version, but that is not crucial).
+- Make sure you have a good Python editor; [Pycharm](https://www.jetbrains.com/pycharm/download) is good (Community edition), but on Windows VSCode which is installed by Anaconda is also sufficient.
+- Check back soon for information on how to download the MEG data we'll work with.
 
 
 # The Sessions
 
-This is a tentative plan for the different days. For the MEG sessions, if we don't finish in one session we will pick up where we ended in the next one.  
+This is a tentative plan for the different days. For the MEG sessions, if we don't finish in one session we will pick up where we ended in the next one. 
 
 ### 1/15: Basics
 We will talk about basic concepts of Python that will be needed for the following sessions. We'll develop some hopefully useful examples involving reading from text files. Basically, if you already know what a class is and how to define one in Python, then you probably do not need to come.
@@ -19,9 +32,4 @@ I will present an overview of the pipeline and then we will analyze data from th
 We will source-localize the data and repeat the test for an N400 in source space (with minimum norm estimates). We will also talk about different parameters that affect the source localization.
  
 ### 1/22: Catch-up, visualization
-We will catch up on anything we the previous two sessions. We will then talk about how to generate figures, and spend any remaining time on other ways to explore the data.
-
-
-# Preparation
-
-Check back soon for information on how to install the software and download the MEG data we'll work with.
+We will first catch up with goals from the previous two sessions. We will then use any remaining time to talk about questions and concerns that may have come up, for example on how to generate figures and on other ways to explore the data.
