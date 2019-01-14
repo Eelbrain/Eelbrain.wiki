@@ -12,9 +12,13 @@ This will create a `conda` environment with all the necessary components install
 
 ## Through a command-line
 
+The following line will generate an environment with the latest version:
+
 ```bash
 $ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck eelbrain
 ```
+
+To install a specific version, modify the last `eelbrain` in the line above to, for example, `eelbrain=0.28`.
 
 
 ## Through Anaconda Navigator
