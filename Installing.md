@@ -3,7 +3,15 @@
 
 The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](https://www.anaconda.com/download), using a dedicated [Conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html). When downloading [Anaconda](https://www.anaconda.com/download), the 3.x version is preferable but not necessary.
 
-# Stable version
+
+# Contents  
+[Installing the release version](#release)  
+[Installing the development version](#dev)  
+
+
+<a name="release"/>
+
+# Installing the release version
 
 This will create a `conda` environment with all the necessary components installed.
 
@@ -68,7 +76,9 @@ In order to use the environment:
 * A working [LaTeX](http://www.latex-project.org/) installation enables exporting tables as pdf.
 
 
-# Development version
+<a name="dev"/>
+
+# Installing the development version
 
 ## MacOS
 
