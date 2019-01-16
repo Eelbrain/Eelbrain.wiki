@@ -13,7 +13,7 @@ Or from a Python session (Windows and Linux):
 
 The GUI should look something like the following:
 
-![GUI Overview](pictures/kit2fiff-1.png)
+![KIT-2-FIFF GUI Overview](pictures/kit2fiff-1.png)
 
 Sections:
 
