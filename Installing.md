@@ -20,6 +20,15 @@ $ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck vtk=8
 
 To install a specific version, modify the last `eelbrain` in the line above to, for example, `eelbrain=0.28`.
 
+To use this environment, activate it with 
+
+```bash
+$ conda activate eelbrain
+(eelbrain) $ 
+```
+
+The leading `(eelbrain)` in the second prompt indicates that the environment is now active.
+
 
 ## Through Anaconda Navigator
 
@@ -45,6 +54,12 @@ The Anaconda Navigator comes with the Anaconda Python distribution and provides 
 - Click the check-box to the left of the package that appears
 - Click `Apply` at the bottom
 - When the `Install packages` dialog appears, click `Apply` again
+
+In order to use the environment:
+
+- Select the `Home` tab on the left
+- In the top left drop-down menu select the environment
+- Launch the preferred Application (e.g. VS Code)
 
 
 ## Optional extensions
