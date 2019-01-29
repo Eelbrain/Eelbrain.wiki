@@ -5,7 +5,8 @@ The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](http
 
 
 # Contents  
-[Installing the release version](#release)  
+[Installing the release version](#release)
+[Updating](#update)
 [Installing a pre-release](#pre-release)  
 [Installing the development version](#dev)  
 
@@ -24,7 +25,7 @@ This will create a `conda` environment with all the necessary components install
 The following line will generate an environment with the latest version:
 
 ```bash
-$ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck vtk=8.1.1 eelbrain
+$ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck eelbrain
 ```
 
 To install a specific version, modify the last `eelbrain` in the line above to, for example, `eelbrain=0.28`.
@@ -75,6 +76,29 @@ In order to use the environment:
 
 * Eelbrain provides functions to interface with R if [rpy2](http://rpy.sourceforge.net) is installed.
 * A working [LaTeX](http://www.latex-project.org/) installation enables exporting tables as pdf.
+
+
+<a name="update"/>
+
+# Updating
+
+To update Eelbrain in an existing environment, run
+
+```bash
+$ conda install -c christianbrodbeck eelbrain
+```
+
+Or for installing a specific version:
+
+```bash
+$ conda install -c christianbrodbeck eelbrain=0.29
+```
+
+To also update dependencies, which might sometimes be necessary, include the `conda-forge` channel:
+
+```bash
+$ conda install -c christianbrodbeck -c conda-forge eelbrain=0.29
+```
 
 
 <a name="pre-release"/>
