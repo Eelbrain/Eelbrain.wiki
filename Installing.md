@@ -1,14 +1,13 @@
 [![Anaconda-Server Badge](https://anaconda.org/christianbrodbeck/eelbrain/badges/version.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
 [![Anaconda-Server Badge](https://anaconda.org/christianbrodbeck/eelbrain/badges/platforms.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
 
-The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](https://www.anaconda.com/download), using a dedicated [Conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html). When downloading [Anaconda](https://www.anaconda.com/download), the 3.x version is preferable but not necessary.
-
-
 # Contents  
-[Installing the release version](#release)
-[Updating](#update)
-[Installing a pre-release](#pre-release)  
-[Installing the development version](#dev)  
+1) [Installing the release version](#release)
+2) [Updating](#update)
+3) [Installing a pre-release](#pre-release)  
+4) [Installing the development version](#dev)  
+
+The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](https://www.anaconda.com/download), using a dedicated [Conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html). When downloading [Anaconda](https://www.anaconda.com/download), the 3.x version is preferable but not necessary.
 
 
 <a name="release"/>
