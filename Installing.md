@@ -6,6 +6,7 @@ The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](http
 
 # Contents  
 [Installing the release version](#release)  
+[Installing a pre-release](#pre-release)  
 [Installing the development version](#dev)  
 
 
@@ -76,9 +77,26 @@ In order to use the environment:
 * A working [LaTeX](http://www.latex-project.org/) installation enables exporting tables as pdf.
 
 
-<a name="dev"/>
+<a name="pre-release"/>
 
-# Installing the development version
+# Pre-release versions
+
+Pre-release versions can be installed using the `dev` [conda label](https://docs.anaconda.com/anaconda-cloud/glossary/#cloud-glossary-label), i.e.
+
+```bash
+$ conda install -c christianbrodbeck/label/dev eelbrain
+```
+
+Or for a specific version:
+
+```bash
+$ conda install -c christianbrodbeck/label/dev eelbrain=0.29b1
+```
+
+
+<a name="dev"/> 
+
+# Development version from GitHub
 
 ## MacOS
 
