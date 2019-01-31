@@ -3,19 +3,41 @@
 - For problems that are not associated with an explicit error message, have a look at [[Problems without traceback]].
 
 
-## VTK not found
+## MNE GUI problems
 
-Error when trying to open MNE-Python GUIs:
+The MNE GUIs (`mne coreg` and `mne kit2fiff`) are particularly vulnerable to dependency conflicts. This section describes some common errors when trying to open MNE-Python GUIs.
+
+
+### PyFace error
+
+```
+RuntimeError: No pyface.toolkits plugin could be loaded for qt4
+```
+
+**MacOS**:
+
+ - Install `pyqt5` with `pip`: `$ pip install pyqt5 vtk mayavi`
+ - Then tell the GUIs to use it: `$ export QT_API=pyqt5`
+ - The latter line has to be re-run whenever a new terminal is opened. It might be useful to add it to the `bash_profile`.
+
+
+### VTK missing
 
 ```
 DistributionNotFound: The 'vtk' distribution was not found and is required by the application
 ```
 
-On **macOS** this might be because of a bug leading to an incorrect version of VTK being installed. Check `$ conda list vtk`. If the installed version is not `8.1.1`, run the following command: `$ conda install -c conda-forge vtk=8.1.1`.
+This might be because of a bug leading to an incorrect version of VTK being installed. Check `$ conda list vtk`. If the installed version is not `8.1.1`, run the following command: `$ conda install -c conda-forge vtk=8.1.1`.
 
-On **Windows** this might indicate that VTK has to be installed from a different source. In the system terminal (not Python), execute these two commands:
+If VTK `8.1.1` is installed and the error persists, VTK has to be installed from a different source. Install it from `pip` with `$ pip install vtk`.
 
-```bash
-pip install pyqt5
-pip install mayavi
-```
+<!---
+This worked on macOS 01/31/2019; the following might be necessary on Windows
+--->
+
+If there are still problems, also re-install QT and Mayavi: `$ pip install pyqt5 mayavi`.
+
+
+### Black image
+
+When the PyQT5 backend can't be initialized, the rendered image in the middle of the GUI stays black. This can probably be solved by installing `pyqt5` with pip: `$ pip install pyqt5`

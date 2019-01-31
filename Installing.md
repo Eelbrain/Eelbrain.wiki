@@ -16,7 +16,7 @@ The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](http
 
 This will create a `conda` environment with all the necessary components installed.
 
-:exclamation: Windows users: see [[Trouble-shooting#vtk-not-found]]
+:exclamation: See also: [[Trouble-shooting#MNE-GUI-problems]]
 
 
 ## Through a command-line
