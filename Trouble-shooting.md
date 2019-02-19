@@ -21,6 +21,17 @@ RuntimeError: No pyface.toolkits plugin could be loaded for qt4
  - The latter line has to be re-run whenever a new terminal is opened. It might be useful to add it to the `bash_profile`.
 
 
+### Function involving brain plots freezes/PyThreadState_Get error
+
+If a function involving mayavi brain plots freezes or crashes with the following error:
+
+```
+Fatal Python error: PyThreadState_Get: no current thread
+```
+
+Try reinstalling VTK with `$ pip install vtk`.
+
+
 ### VTK missing
 
 ```
