@@ -1,5 +1,5 @@
-[![Anaconda-Server Badge](https://anaconda.org/conda-forge/eelbrain/badges/version.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
-[![Anaconda-Server Badge](https://anaconda.org/conda-forge/eelbrain/badges/platforms.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
+[![Anaconda-Server Badge](https://img.shields.io/conda/vn/conda-forge/eelbrain.svg)](https://anaconda.org/conda-forge/eelbrain)
+[![Anaconda-Server Badge](https://img.shields.io/conda/pn/conda-forge/eelbrain.svg)](https://anaconda.org/conda-forge/eelbrain)
 
 # Contents  
 1) [Installing the release version](#release)
