@@ -1,5 +1,5 @@
-[![Anaconda-Server Badge](https://anaconda.org/christianbrodbeck/eelbrain/badges/version.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
-[![Anaconda-Server Badge](https://anaconda.org/christianbrodbeck/eelbrain/badges/platforms.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
+[![Anaconda-Server Badge](https://anaconda.org/conda-forge/eelbrain/badges/version.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
+[![Anaconda-Server Badge](https://anaconda.org/conda-forge/eelbrain/badges/platforms.svg)](https://anaconda.org/christianbrodbeck/eelbrain)
 
 # Contents  
 1) [Installing the release version](#release)
@@ -24,10 +24,10 @@ This will create a `conda` environment with all the necessary components install
 The following line will generate an environment with the latest version:
 
 ```bash
-$ conda create -n eelbrain -c conda-forge -c defaults -c christianbrodbeck eelbrain
+$ conda create -n eelbrain -c conda-forge eelbrain
 ```
 
-To install a specific version, modify the last `eelbrain` in the line above to, for example, `eelbrain=0.28`.
+To install a specific version, modify the last `eelbrain` in the line above to, for example, `eelbrain=0.29`.
 
 To use this environment, activate it with 
 
@@ -48,7 +48,6 @@ The Anaconda Navigator comes with the Anaconda Python distribution and provides 
 
   - Click `Add`
   - Type `conda-forge` and hit enter
-  - Type `christianbrodbeck` and hit enter
   - Click `Update channels`
   
 - At the bottom left, click `Create`
@@ -84,19 +83,13 @@ In order to use the environment:
 To update Eelbrain in an existing environment, run
 
 ```bash
-$ conda install -c christianbrodbeck eelbrain
+$ conda install -c conda-forge eelbrain
 ```
 
 Or for installing a specific version:
 
 ```bash
-$ conda install -c christianbrodbeck eelbrain=0.29
-```
-
-To also update dependencies, which might sometimes be necessary, include the `conda-forge` channel:
-
-```bash
-$ conda install -c christianbrodbeck -c conda-forge eelbrain=0.29
+$ conda install -c conda-forge eelbrain=0.29
 ```
 
 
@@ -104,16 +97,16 @@ $ conda install -c christianbrodbeck -c conda-forge eelbrain=0.29
 
 # Pre-release versions
 
-Pre-release versions can be installed using the `dev` [conda label](https://docs.anaconda.com/anaconda-cloud/glossary/#cloud-glossary-label), i.e.
+Pre-release versions can be installed from the `christianbrodbeck` channel:
 
 ```bash
-$ conda install -c christianbrodbeck/label/dev eelbrain
+$ conda install -c christianbrodbeck eelbrain
 ```
 
 Or for a specific version:
 
 ```bash
-$ conda install -c christianbrodbeck/label/dev eelbrain=0.29b1
+$ conda install -c christianbrodbeck eelbrain=0.30b1
 ```
 
 
