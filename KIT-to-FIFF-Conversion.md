@@ -41,11 +41,12 @@ If a marker is bad even after combining pre- and post-markers, it can be turned 
 
 ## 6. Events
 
-Select the appropriate settings for extracting events from the data file.
+While KIT files represent events as binary impulses on multiple channels, FIFF files represent events in a single channel which has an integer value at each time point (0 if there is no event). Conversion to the FIFF format thus entails merging events from multiple channels into a single time series:
 
-- `Value Coding`: How to convert `*.sqd` channel indexes to `*.fif` event values. The first two options treat successive channels as bits of a binary number. The last option uses the channel index as event value. 
-- `Channels`: specify the channels that contain events
-- `Threshold`: Threshold for detecting events in the analog trigger channel 
+- `Event onset`: Whether events in the KIT channels are represented as signal drop (`Trough`) or as signal increase (`Peak`).
+- `Value Coding`: How to convert `*.sqd` channel indexes to `*.fif` event values. `Little-endian` and `Big-endian` treat successive channels as bits of a binary number. `Channel#` uses the KIT channel index as event value; if multiple channels are on at the same time, their values are summed. 
+- `Channels`: specify the channels that contain events in the KIT file.
+- `Threshold`: Threshold for detecting events in the analog trigger channel (KIT channels are recorded as continuous value, and the `Threshold` is used to turn this into a binary state).
 
 Use the `Find Events` button to test the settings.
 
