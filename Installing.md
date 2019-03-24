@@ -5,7 +5,8 @@
 1) [Installing the release version](#release)
 2) [Updating](#update)
 3) [Installing a pre-release](#pre-release)  
-4) [Installing the development version](#dev)  
+4) [Installing a development version](#branch)  
+5) [Installing for development](#dev)  
 
 The recommended way to use Eelbrain is with Continuum Analytics' [Anaconda](https://www.anaconda.com/download), using a dedicated [Conda environment](https://conda.io/docs/user-guide/tasks/manage-environments.html). When downloading [Anaconda](https://www.anaconda.com/download), the 3.x version is preferable but not necessary.
 
@@ -110,25 +111,55 @@ $ conda install -c christianbrodbeck eelbrain=0.30b1
 ```
 
 
-<a name="dev"/> 
+<a name="branch"/>
 
-# Development version from GitHub
+# A branch from GitHub
 
-## MacOS
-
-After cloning the repository from GitHub (and changing into its root folder), generate the development environment with 
+Download the environment file and create the `eeldev` conda environment:
 
 ```bash
+$ curl -O https://raw.githubusercontent.com/christianbrodbeck/Eelbrain/master/env-dev.yml
+$ conda env create --file=env-dev.yml
+```
+
+Activate the environment:
+
+```bash
+$ conda activate eeldev
+```
+
+Install the relevant development branch into the environment. If installing a specific branch, replace "master" with the branch name:
+
+```bash
+$ pip install https://github.com/christianbrodbeck/Eelbrain/archive/master.zip
+```
+
+
+<a name="dev"/> 
+
+# Git repository for development
+
+On the [Eelbrain GitHub site](https://github.com/christianbrodbeck/Eelbrain), create a fork of Eelbrain by clicking the `Fork` button. Clone your fork to your local computer (execute this command from the directory in which you want the Eelbrain source folder to be located):
+
+```bash
+$ git clone https://github.com/<username>/Eelbrain.git
+```
+
+Changing into the new `Eelbrain` folder and generate the development environment:
+
+```bash
+$ cd Eelbrain
 $ conda env create --file=env-dev.yml
 ```
 
 Activate the environment, then install Eelbrain into it with
 
 ```bash
+$ conda activate eeldev
 $ pip install -e .
 ```
 
-Finally, fix the `$ eelbrain` command to use the framework build of Python
+MacOS only: fix the `$ eelbrain` command to use the framework build of Python
 
 ```bash
 $ ./fix-bin
