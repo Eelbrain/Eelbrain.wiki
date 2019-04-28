@@ -159,8 +159,14 @@ $ conda activate eeldev
 $ pip install -e .
 ```
 
-MacOS only: fix the `$ eelbrain` command to use the framework build of Python
+MacOS only: patch the `$ eelbrain` command to use the framework build of Python
 
 ```bash
 $ ./fix-bin
+```
+
+Tests that involve GUIs also need to be run with a framework build; in order to do that, also patch `pytest` with
+
+```bash
+$ ./fix-bin pytest
 ```
