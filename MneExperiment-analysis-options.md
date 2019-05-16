@@ -15,7 +15,7 @@ Multiple MEG recording files for the same subject can be designated with differe
 
 In order to implement different visits in the `MneExperiment` pipeline:
 
-- Add a `visit` attribute to the `MneExperiment` subclass definition, with a list of visit names. The empty string is allowed. For example, for a base recording and a 6 month follow up, you could use `visit = (‘’, ‘6mt’)`.
+- Add a `visits` attribute to the `MneExperiment` subclass definition, with a list of visit names. The empty string is allowed. For example, for a base recording and a 6 month follow up, you could use `visits = (‘’, ‘6mt’)`.
 - For MEG FIFF files, the `{session}` template is extended to `{session} {visit}`. When `visit` is `’’`, it is just `{session}`. In the example, if the recording `session` is called “mystudy”, you would have two FIFF files for each subject, `Rxxx_mystudy-raw.fif` and `Rxxx_mystudy 6mt-raw.fif`.
 - Each visit needs a separate coregistration. These would be `Rxxx-trans.fif` and `Rxxx 6mt-trans.fif`.
 
