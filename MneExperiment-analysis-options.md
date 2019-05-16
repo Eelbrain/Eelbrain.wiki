@@ -16,7 +16,9 @@ Multiple MEG recording files for the same subject can be designated with differe
 In order to implement different visits in the `MneExperiment` pipeline:
 
 - Add a `visits` attribute to the `MneExperiment` subclass definition, with a list of visit names. The empty string is allowed. For example, for a base recording and a 6 month follow up, you could use `visits = (‘’, ‘6mt’)`.
-- For MEG FIFF files, the `{session}` template is extended to `{session} {visit}`. When `visit` is `’’`, it is just `{session}`. In the example, if the recording `session` is called “mystudy”, you would have two FIFF files for each subject, `Rxxx_mystudy-raw.fif` and `Rxxx_mystudy 6mt-raw.fif`.
-- Each visit needs a separate coregistration. These would be `Rxxx-trans.fif` and `Rxxx 6mt-trans.fif`.
+- For MEG FIFF files, the `{session}` template is extended to `{session} {visit}`. When `visit` is `’’`, it is just `{session}`. In the example, if the recording `session` is called “task_1”, you would have two FIFF files for each subject, `Rxxx_task_1-raw.fif` and `Rxxx_task_1 6mt-raw.fif`.
+- Each visit needs a separate coregistration. These would be `Rxxx-trans.fif` and `Rxxx 6mt-trans.fif`. 
+
+  - When using a template brain: since the participant's head size should not change between visits, use the same MRI-subject for all visits. From the second visit onwards, do coregistration as if an actual MRI were available: select the previously scaled MRI as `MRI subject`, and set `Scaling mode` to `None`. When hitting `Save`, you should only be prompted to save a `*-trans.fif`-file, without creating a separate MRI-subject.
 
 `visit` now is an analysis parameter. Use `e.set(visit=‘’)` and `e.set(visit=‘6mt’)` to perform preprocessing and data analysis for the different visits.
