@@ -26,7 +26,7 @@ In the top field, specify the directory that contains the brain models. This is 
 
 ## 2. Digitization source
 
-This panel is for selecting the head shape associated with the MEG recording. Click the folder icon and find a `*-raw.fif` file for the subject for which you want to generate a brain.
+This panel is for selecting the head shape associated with the MEG recording. Click the folder icon and find a `*-raw.fif` file for the subject for which you want to generate a brain. If several `*-raw.fif` files were acquired in a single visit, they can be treated interchangeably, as long as the same head shape is embedded in them.
 
 ## 3. Scaling
 
