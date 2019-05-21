@@ -84,7 +84,7 @@ In order to use the environment:
 To update Eelbrain in an existing environment, run
 
 ```bash
-$ conda install -c conda-forge eelbrain
+$ conda update -c conda-forge eelbrain
 ```
 
 Or for installing a specific version:
