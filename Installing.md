@@ -98,16 +98,23 @@ $ conda install -c conda-forge eelbrain=0.29
 
 # Pre-release versions
 
-Pre-release versions can be installed from the `christianbrodbeck` channel:
+Pre-release versions can be installed from the `christianbrodbeck` channel. To 
+create a new environment:
+
+```bash
+$ conda create -n eelpre -c christianbrodbeck -c conda-forge eelbrain
+```
+
+To install/update into an existing environment:
 
 ```bash
 $ conda install -c christianbrodbeck eelbrain
 ```
 
-Or for a specific version:
+To install a specific version, add it to the modeule name:
 
 ```bash
-$ conda install -c christianbrodbeck eelbrain=0.30b1
+$ conda install -c christianbrodbeck eelbrain=0.31a1
 ```
 
 
