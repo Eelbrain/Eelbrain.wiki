@@ -141,6 +141,11 @@ Install the relevant development branch into the environment. If installing a sp
 $ pip install https://github.com/christianbrodbeck/Eelbrain/archive/master.zip
 ```
 
+> **_NOTE:_** In order for this to work on macOS, the Xcode Command Line Tools need to be installed. If they are not, the `pip install` command will fail with a long error message including `fatal error: 'stdio.h' file not found`. In order to install the Command Line Tools, run:
+>    ```bash
+>    $ xcode-select --install
+>    ```
+
 
 <a name="dev"/> 
 
