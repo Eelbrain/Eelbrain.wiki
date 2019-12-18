@@ -19,7 +19,7 @@ Sections:
 
 ## 1. MRI source
 
-In the top field, specify the directory that contains the brain models. This is probably `your_experiment/mri`. After that, the existing brain models should appear in the dropdown menu below. If the `fsaverage` brain does not exist yet, create it with the corresponding button below the menu. After selecting `fsaverage` in the drop-down menu, the `fsaverage` head should appear in the GUI as below. If it does not, you might eed to restart the GUI.
+In the top field, specify the directory that contains the brain models. This is probably `your_experiment/mri`. After that, the existing brain models should appear in the dropdown menu below. If the `fsaverage` brain does not exist yet, create it with the corresponding button below the menu. After selecting `fsaverage` in the drop-down menu, the `fsaverage` head should appear in the GUI as below. If it does not appear, you might need to restart the GUI, and possibly specify the subjects-directory as command-line argument (`$ mne coreg -d experiment_root/mri`).
 
 ![Coregistration GUI with fsaverage](pictures/coreg-fsa-1.png)
 
