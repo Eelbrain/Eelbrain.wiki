@@ -1,6 +1,7 @@
 Summary pages:
 
 - [[Installing]]
+- [[Using in Notebooks]]
 - [[MNE Pipeline]]
 - [[Trouble-shooting]]
 
