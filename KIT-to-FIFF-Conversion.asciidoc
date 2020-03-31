@@ -67,6 +67,8 @@ Once all settings are correct, use the `Save FIFF...` button to save. Once savin
 * If the same subject has multiple raw files, just switch the `Data` in panel 4 and save again.
 * To move to the next subject, use the `Clear All` button to reset the data files (event settings will stay).
 
+NOTE: FIFF files have a 2 Gb size limit. If that limit is exceeded, additional files with number tags (`-1` etc.) in their filenames are produced. The first file contains a reference to the filenames of the additional files, so that when reading the first file, the additional files are automatically read too. As a consequence of this, however, the additional files cannot be renamed without breaking this linkage.
+
 
 == Common issues
 
