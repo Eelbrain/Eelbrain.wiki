@@ -1,18 +1,20 @@
-# Surface reconstruction
+== Surface reconstruction
 
-FreeSurfer [recon-all](https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all) command.
+FreeSurfer https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all[recon-all] command.
 
-# Coregistration
+== Coregistration
 
 The coregistration utility is part of MNE-Python. It can be started from a bash terminal (Linux) with:
 
-```bash
+[source,bash]
+----
 $ mne coreg
-```
+----
 
 Or from a Python session (Windows and Linux):
 
-```python
+[source,python]
+----
 >>> import mne
 >>> mne.gui.coregistration()
-```
+----

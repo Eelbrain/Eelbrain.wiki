@@ -1,0 +1,35 @@
+:toc:
+
+== Processing sequence
+
+Below is a list of processing steps from loading events to loading epoch data, for different types of epochs. Arrows to methods indicate `MneExperiment` methods which can be used to load data at that stage.
+
+=== Primary epoch
+
+. Load all events (using `e.load_events()`)
+. Apply `sel` event selection
+. discard rejected trials
+. Shift trigger position (`i_start`) by `trigger_shift`
+. Add variables from `vars` (-> `e.load_selected_events()`)
+. Load MEG data for epochs
+. baseline correction
+. `post_baseline_trigger_shift` (-> `e.load_epochs()`)
+
+=== Secondary epoch (with `base` parameter)
+
+. Load base events (using `e.load_selected_events()` for base epoch)
+. Apply `sel` event selection
+. Shift trigger position (`i_start`) by `trigger_shift`
+. Add variables from `vars` (-> `e.load_selected_events()`)
+. Load MEG data for epochs
+. baseline correction
+. `post_baseline_trigger_shift` (-> `e.load_epochs()`)
+
+=== Super-epoch (with `sub` parameter)
+
+. Load events (using `e.load_selected_events()` for each `sub`-epoch). A new `Factor` `“epoch”` is added with the name of the sub-epoch from which each event stems.
+. Shift trigger position (`i_start`) by `trigger_shift`
+. Add variables from `vars` (-> `e.load_selected_events()`)
+. Load MEG data for epochs
+. baseline correction
+. `post_baseline_trigger_shift` (-> `e.load_epochs()`)

@@ -1,0 +1,16 @@
+== Get started
+
+Follow these steps to use the `MneExperiment` pipeline:
+
+. Generate the `root` folder for your experiment. Inside, generate two folders: `meg` and `mri`.
+. Convert data to *.fif files (see link:KIT-to-FIFF-Conversion[]), saving the files using the following path template: `{root}/meg/{subject}/{subject}_{session}-raw.fif`.
+. For source space analysis, generate structural brain models in the `mri` directory:
+* With a subject-specific structural MRI available: link:Coregistration%3A-Structural-MRI[Coregistration: Structural MRI]
+* Using a template brain: link:Coregistration%3A-Template-Brain[Coregistration: Template Brain]
+. Follow the https://eelbrain.readthedocs.io/en/stable/experiment.html#step-by-step[Step by step guide] for setting up the Experiment class.
+* Some more specific link:MneExperiment-analysis-options[].
+
+== Implementation details
+
+* link:MneExperiment-Epochs[]
+* link:Cache-Folder[] -- where `MneExperiment` stores intermediate files

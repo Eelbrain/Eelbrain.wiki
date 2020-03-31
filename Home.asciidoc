@@ -1,0 +1,9 @@
+== Summary pages
+
+* link:Installing[Installing Eelbrain]
+* link:Using-in-Notebooks[Using Eelbrain in Jupyter Notebooks]
+* link:MNE-Pipeline[MNE Pipeline]
+* link:Trouble-shooting[Trouble-shooting]
+
+For more Wiki topics search the contents on the right.
+The main documentation for Eelbrain is at http://eelbrain.readthedocs.io/.

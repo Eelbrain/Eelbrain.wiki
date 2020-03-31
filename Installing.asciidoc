@@ -1,0 +1,177 @@
+:toc: macro
+
+image:https://img.shields.io/conda/vn/conda-forge/eelbrain.svg[Anaconda Version, link=https://anaconda.org/conda-forge/eelbrain]
+image:https://img.shields.io/conda/pn/conda-forge/eelbrain.svg[Anaconda Platforms, link=https://anaconda.org/conda-forge/eelbrain]
+
+The recommended way to use Eelbrain is with Continuum Analytics' https://www.anaconda.com/download[Anaconda], using a dedicated https://conda.io/docs/user-guide/tasks/manage-environments.html[Conda environment]. When downloading https://www.anaconda.com/download[Anaconda], the 3.x version is preferable but not necessary.
+
+toc::[]
+
+== Installing the release version
+
+This will create a `conda` environment with all the necessary components installed.
+
+WARNING: See link:Trouble-shooting#MNE-GUI-problems[Trouble-shooting] advice
+
+=== Through a command-line
+
+The following line will generate an environment with the latest version:
+
+[source,bash]
+----
+$ conda create -n eelbrain -c conda-forge eelbrain
+----
+
+To install a specific version, modify the last `eelbrain` in the line above to, for example, `eelbrain=0.29`.
+
+To use this environment, activate it with
+
+[source,bash]
+----
+$ conda activate eelbrain
+(eelbrain) $ 
+----
+
+The leading `(eelbrain)` in the second prompt indicates that the environment is now active.
+
+=== Through Anaconda Navigator
+
+The Anaconda Navigator comes with the Anaconda Python distribution and provides a GUI for managing environments.
+
+* On the left, click `Environments`
+* At the top, click `Channels` (this has to be done only once)
+** Click `Add`
+** Type `conda-forge` and hit enter
+** Click `Update channels`
+* At the bottom left, click `Create`
+** Give the environment a name (e.g. `eelbrain`)
+** Below select Python `3.6`
+** Click `Create`
+* Now, select the drop-down menu at the top that currently says `installed` and select `Not installed`
+* You might have to click `Update index...` to the left
+* In the `Search Packages` box type `eelbrain`
+* Click the check-box to the left of the package that appears
+* Click `Apply` at the bottom
+* When the `Install packages` dialog appears, click `Apply` again
+
+In order to use the environment:
+
+* Select the `Home` tab on the left
+* In the top left drop-down menu select the environment
+* Launch the preferred Application (e.g. VS Code)
+
+=== Optional extensions
+
+* Eelbrain provides functions to interface with R if http://rpy.sourceforge.net[rpy2] is installed.
+* A working http://www.latex-project.org/[LaTeX] installation enables exporting tables as pdf.
+
+== Updating
+
+To update Eelbrain in an existing environment, run
+
+[source,bash]
+----
+$ conda update -c conda-forge eelbrain
+----
+
+Or for installing a specific version:
+
+[source,bash]
+----
+$ conda install -c conda-forge eelbrain=0.29
+----
+
+== Pre-release versions
+
+Pre-release versions can be installed from the `christianbrodbeck` channel. To create a new environment:
+
+[source,bash]
+----
+$ conda create -n eelpre -c christianbrodbeck -c conda-forge eelbrain
+----
+
+To install/update into an existing environment:
+
+[source,bash]
+----
+$ conda install -c christianbrodbeck eelbrain
+----
+
+To install a specific version, add it to the modeule name:
+
+[source,bash]
+----
+$ conda install -c christianbrodbeck eelbrain=0.31a1
+----
+
+== A branch from GitHub
+
+Download the environment file and create the `eeldev` conda environment:
+
+[source,bash]
+----
+$ curl -O https://raw.githubusercontent.com/christianbrodbeck/Eelbrain/master/env-dev.yml
+$ conda env create --file=env-dev.yml
+----
+
+Activate the environment:
+
+[source,bash]
+----
+$ conda activate eeldev
+----
+
+Install the relevant development branch into the environment. If installing a specific branch, replace "master" with the branch name:
+
+[source,bash]
+----
+$ pip install https://github.com/christianbrodbeck/Eelbrain/archive/master.zip
+----
+
+____
+*_NOTE:_* In order for this to work on macOS, the Xcode Command Line Tools need to be installed. If they are not, the `pip install` command will fail with a long error message including `fatal error: 'stdio.h' file not found`. In order to install the Command Line Tools, run:
+
+[source,bash]
+----
+$ xcode-select --install
+----
+____
+
+== Git repository for development
+
+On the https://github.com/christianbrodbeck/Eelbrain[Eelbrain GitHub site], create a fork of Eelbrain by clicking the `Fork` button. Clone your fork to your local computer (execute this command from the directory in which you want the Eelbrain source folder to be located):
+
+[source,bash]
+----
+$ git clone https://github.com/<username>/Eelbrain.git
+----
+
+Changing into the new `Eelbrain` folder and generate the development environment:
+
+[source,bash]
+----
+$ cd Eelbrain
+$ conda env create --file=env-dev.yml
+----
+
+Activate the environment, then install Eelbrain into it with
+
+[source,bash]
+----
+$ conda activate eeldev
+$ pip install -e .
+----
+
+MacOS only: patch the `$ eelbrain` command to use the framework build of Python
+
+[source,bash]
+----
+$ ./fix-bin
+----
+
+Tests that involve GUIs also need to be run with a framework build; in order to do that, also patch `pytest` with
+
+[source,bash]
+----
+$ ./fix-bin pytest
+----
