@@ -28,6 +28,8 @@ In the top field, specify the directory that contains the brain models. This is 
 
 image::pictures/coreg-fsa-1.png[Coregistration GUI with fsaverage]
 
+IMPORTANT: If the head shape does not appear in the GUI upon selecting an MRI, try restarting the GUI while specifying the subjects-directory: ``$ mne coreg -d /experiment/mri``
+
 
 == 2. Digitization source
 
