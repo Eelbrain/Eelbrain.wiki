@@ -1,3 +1,5 @@
+:tip-caption: :bulb:
+
 == Summary pages
 
 * link:Installing[Installing Eelbrain]
@@ -7,3 +9,5 @@
 
 For more Wiki topics search the contents on the right.
 The main documentation for Eelbrain is at http://eelbrain.readthedocs.io/.
+
+TIP: To search the wiki, use the GitHub search bar at the top left and search "in this repository".
