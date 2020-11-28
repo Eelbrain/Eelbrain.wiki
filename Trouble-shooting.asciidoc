@@ -6,6 +6,14 @@
 * Sometimes these are not outright errors but just warnings: see link:Warnings[].
 * For problems that are not associated with an explicit error message, have a look at link:Problems-without-traceback[].
 
+== Pickle protocol 5
+....
+ValueError: unsupported pickle protocol: 5
+....
+
+Pickle https://docs.python.org/3.8/library/pickle.html#data-stream-format[protocol 5] was introduced in Python 3.8, and older versions of Python cannot read files saved with this protocol. The solution is usually to either switch to Python ≥ 3.8, or to open the files in Python ≥ 3.8 and resave them with protocol 4.
+
+
 == MNE GUI problems
 
 The MNE GUIs (`mne coreg` and `mne kit2fiff`) are particularly vulnerable to dependency conflicts. This section describes some common errors when trying to open MNE-Python GUIs.
