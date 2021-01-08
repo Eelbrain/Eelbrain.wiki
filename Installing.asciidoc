@@ -45,7 +45,7 @@ The Anaconda Navigator comes with the Anaconda Python distribution and provides 
 ** Click `Update channels`
 * At the bottom left, click `Create`
 ** Give the environment a name (e.g. `eelbrain`)
-** Below select Python `3.6`
+** Below select the latest Python `3.x` version for which Eelbrain is available
 ** Click `Create`
 * Now, select the drop-down menu at the top that currently says `installed` and select `Not installed`
 * You might have to click `Update index...` to the left
