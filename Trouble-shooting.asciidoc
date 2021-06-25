@@ -18,6 +18,16 @@ Pickle https://docs.python.org/3.8/library/pickle.html#data-stream-format[protoc
 
 The MNE GUIs (`mne coreg` and `mne kit2fiff`) are particularly vulnerable to dependency conflicts. This section describes some common errors when trying to open MNE-Python GUIs.
 
+=== MRI model is missing from 3d view
+
+In recent versions sometimes the 3d view shows fiducial points but does not show the MRI head model, even after changing the MRI directory and MRI subject. This can be fixed by specifying the subjects-directory before starting the GUI, with a command-line argument:
+
+....
+$ mne coreg -d path/to/mri_subjects_directory
+....
+
+Alternatively, the subjects-diretory can also be specified through the `SUBJECTS_DIR` environment variable.
+
 === PyFace error
 
 ....
