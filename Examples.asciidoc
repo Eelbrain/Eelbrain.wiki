@@ -1,0 +1,9 @@
+https://eelbrain.readthedocs.io/en/stable/auto_examples[Eelbrain examples] are rendered with https://sphinx-gallery.github.io[Sphinx-Gallery].
+
+For modifying or creating examples it is more convenient to work with Jupyter notebooks. Jupytext can be used to convert notebooks to/from the sphinx-gallery format:
+
+[source,bash]
+----
+$ jupytext --to py:sphinx example.ipynb
+$ jupytext --from py:sphinx --to ipynb example.py
+----
