@@ -1,9 +1,12 @@
 :toc: macro
 
-image:https://img.shields.io/conda/vn/conda-forge/eelbrain.svg[Anaconda Version, link=https://anaconda.org/conda-forge/eelbrain]
+image:https://img.shields.io/conda/vn/conda-forge/eelbrain.svg[Anaconda Version, link=https://eelbrain.readthedocs.io]
+image:https://anaconda.org/conda-forge/eelbrain/badges/version.svg[Pre-release Version, link=https://eelbrain.readthedocs.io/en/latest/changes.html]
 image:https://img.shields.io/conda/pn/conda-forge/eelbrain.svg[Anaconda Platforms, link=https://anaconda.org/conda-forge/eelbrain]
 
 The recommended way to use Eelbrain is with Continuum Analytics' https://www.anaconda.com/download[Anaconda], using a dedicated https://conda.io/docs/user-guide/tasks/manage-environments.html[Conda environment]. When downloading https://www.anaconda.com/download[Anaconda], the 3.x version is preferable but not necessary.
+
+TIP: For faster environment management, replace `conda` with link:https://github.com/mamba-org/mamba#readme[`mamba`]
 
 toc::[]
 
@@ -11,7 +14,7 @@ toc::[]
 
 This will create a `conda` environment with all the necessary components installed.
 
-WARNING: See link:Trouble-shooting#MNE-GUI-problems[Trouble-shooting] advice
+NOTE: See link:Trouble-shooting#MNE-GUI-problems[Trouble-shooting] advice
 
 === Through a command-line
 
@@ -23,6 +26,13 @@ $ conda create -n eelbrain -c conda-forge eelbrain
 ----
 
 To install a specific version, modify the last `eelbrain` in the line above to, for example, `eelbrain=0.29`.
+
+To install other useful libraries at the same time:
+
+[source,bash]
+----
+$ conda create -n eelbrain -c conda-forge eelbrain jupyterlab seaborn
+----
 
 To use this environment, activate it with
 
@@ -88,26 +98,20 @@ Newer version of Eelbrain support files generated with previous versions. Howeve
 
 == Pre-release versions
 
-Pre-release versions can be installed from the `christianbrodbeck` channel. To create a new environment:
+Sometimes pre-release versions are available with new or experimental features (check the version number in the badge at the top of this page). These pre-releases can be installed by including the `conda-forge/label/eelbrain_dev` channel. To create a new environment with a specific version, use for example:
 
 [source,bash]
 ----
-$ conda create -n eelpre -c christianbrodbeck -c conda-forge eelbrain
+$ conda create -n eelpre -c conda-forge/label/eelbrain_dev -c conda-forge "eelbrain = 0.36a0"
 ----
 
-To install/update into an existing environment:
-
-[source,bash]
-----
-$ conda install -c christianbrodbeck eelbrain
-----
-
-To install a specific version, add it to the modeule name:
+To update, install into an existing environment:
 
 [source,bash]
 ----
-$ conda install -c christianbrodbeck eelbrain=0.31a1
+$ conda install -c conda-forge/label/eelbrain_dev "eelbrain = 0.36a0"
 ----
+
 
 == A branch from GitHub
 
