@@ -14,6 +14,37 @@ ValueError: unsupported pickle protocol: 5
 Pickle https://docs.python.org/3.8/library/pickle.html#data-stream-format[protocol 5] was introduced in Python 3.8, and older versions of Python cannot read files saved with this protocol. The solution is usually to either switch to Python ≥ 3.8, or to open the files in Python ≥ 3.8 and resave them with protocol 4.
 
 
+== MacOS: Framework build
+
+On macOS, the GUI tool Eelbrain uses requires a special build of Python called
+a "Framework build". You might see this error when trying to create a plot:
+
+....
+SystemExit: This program needs access to the screen.
+Please run with a Framework build of python, and only when you are
+logged in on the main display of your Mac.
+....
+
+In order to avoid this, Eelbrain installs a shortcut to start https://ipython.readthedocs.io[`IPython`] with a Framework build:
+
+....
+$ eelbrain
+....
+
+This automatically launches IPython with the "eelbrain" profile. A default startup script that executes `from eelbrain import *` is created, and can be changed in the corresponding https://ipython.readthedocs.io/en/stable/interactive/tutorial.html?highlight=startup#startup-files[IPython profile].
+
+
+== Quitting iPython
+
+Sometimes after using GUIs iPython seems to get stuck during quitting after this line:
+
+....
+Do you really want to exit ([y]/n)? y
+....
+
+In those instances, pressing ctrl-c usually terminates iPython immediately.
+
+
 == MNE GUI problems
 
 The MNE GUIs (`mne coreg` and `mne kit2fiff`) are particularly vulnerable to dependency conflicts. This section describes some common errors when trying to open MNE-Python GUIs.
