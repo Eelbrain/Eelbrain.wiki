@@ -109,7 +109,7 @@ To update, install into an existing environment:
 
 [source,bash]
 ----
-$ conda install -c conda-forge/label/eelbrain_dev "eelbrain = 0.36a0"
+$ conda install -c conda-forge/label/eelbrain_dev -c conda-forge "eelbrain = 0.38a4"
 ----
 
 
