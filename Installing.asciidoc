@@ -4,7 +4,7 @@ image:https://img.shields.io/conda/vn/conda-forge/eelbrain.svg[Anaconda Version,
 image:https://anaconda.org/conda-forge/eelbrain/badges/version.svg[Pre-release Version, link=https://eelbrain.readthedocs.io/en/latest/changes.html]
 image:https://img.shields.io/conda/pn/conda-forge/eelbrain.svg[Anaconda Platforms, link=https://anaconda.org/conda-forge/eelbrain]
 
-The recommended way to use Eelbrain is with Continuum Analytics' https://www.anaconda.com/download[Anaconda], using a dedicated https://conda.io/docs/user-guide/tasks/manage-environments.html[Conda environment]. When downloading https://www.anaconda.com/download[Anaconda], the 3.x version is preferable but not necessary.
+The recommended way to use Eelbrain is with Continuum Analytics' https://www.anaconda.com/download[Anaconda], using a dedicated https://conda.io/docs/user-guide/tasks/manage-environments.html[Conda environment].
 
 TIP: For faster environment management, replace `conda` with link:https://github.com/mamba-org/mamba#readme[`mamba`]
 
