@@ -3,11 +3,37 @@
 == The coregistration utility
 
 
+=== Initial experiment setup
+
+When creating a new experiment, the template brain has to be added to the experiment's files. This needs to be done manually, before staring the coregistration utility.
+
+First create an MRI-directory in the experiment's root directory.
+Assuming the experiment's folder is `~/Data/Experiment`:
+
+[source,bash]
+----
+$ cd ~/Data/Experiment
+$ mkdir mri
+----
+
+Next, create the template brain in the new MRI-directory. In Python:
+
+[source,python]
+----
+>>> import mne
+# First argument: path to your FreeSurfer installation
+# subjects_dir: path to your experiment's MRI-directory
+>>> mne.create_default_subject('/Applications/freesurfer/7.4.1', subjects_dir='~/Data/Experiment/mri')
+----
+
+
+=== Starting the coregistration utility
+
 The coregistration utility is part of MNE-Python. It can be started from a bash terminal (Linux) with:
 
 [source,bash]
 ----
-$ mne coreg
+$ mne coreg -d ~/Data/Experiment/mri
 ----
 
 Or from a Python session (Windows and Linux):
@@ -15,7 +41,7 @@ Or from a Python session (Windows and Linux):
 [source,python]
 ----
 >>> import mne
->>> mne.gui.coregistration()
+>>> mne.gui.coregistration(subjects_dir='~/Data/Experiment/mri')
 ----
 
 .The coregistration GUI on macOS. Sections below refer to panel numbers.
@@ -28,7 +54,7 @@ In the top field, specify the directory that contains the brain models. This is 
 
 image::pictures/coreg-fsa-1.png[Coregistration GUI with fsaverage]
 
-IMPORTANT: If the head shape does not appear in the GUI upon selecting an MRI, try restarting the GUI while specifying the subjects-directory: ``$ mne coreg -d /experiment/mri``
+IMPORTANT: If the head shape does not appear in the GUI upon selecting an MRI, try restarting the GUI while specifying the subjects-directory: ``$ mne coreg -d ~/Data/Experiment/mri``
 
 
 == 2. Digitization source
