@@ -112,15 +112,15 @@ Download the environment file and create the `eeldev` conda environment:
 
 [source,bash]
 ----
-$ curl -O https://raw.githubusercontent.com/christianbrodbeck/Eelbrain/master/env-dev.yml
-$ conda env create --file=env-dev.yml
+$ curl -O https://raw.githubusercontent.com/christianbrodbeck/Eelbrain/main/env-dev.yml
+$ mamba env create --file=env-dev.yml
 ----
 
 Activate the environment:
 
 [source,bash]
 ----
-$ conda activate eeldev
+$ mamba activate eeldev
 ----
 
 Install the relevant development branch into the environment. If installing a specific branch, replace "main" with the branch name:
@@ -131,7 +131,7 @@ $ pip install https://github.com/christianbrodbeck/Eelbrain/archive/main.zip
 ----
 
 ____
-*_NOTE:_* In order for this to work on macOS, the Xcode Command Line Tools need to be installed. If they are not, the `pip install` command will fail with a long error message including `fatal error: 'stdio.h' file not found`. In order to install the Command Line Tools, run:
+*_NOTE:_* In order for this to work on macOS, the Xcode Command Line Tools may need to be installed. If they are not, the `pip install` command may fail with a long error message including `fatal error: 'stdio.h' file not found`. In order to install the Command Line Tools, run:
 
 [source,bash]
 ----
