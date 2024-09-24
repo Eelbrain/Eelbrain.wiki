@@ -4,17 +4,11 @@ image:https://img.shields.io/conda/vn/conda-forge/eelbrain.svg[Anaconda Version,
 image:https://anaconda.org/conda-forge/eelbrain/badges/version.svg[Pre-release Version, link=https://eelbrain.readthedocs.io/en/latest/changes.html]
 image:https://img.shields.io/conda/pn/conda-forge/eelbrain.svg[Anaconda Platforms, link=https://anaconda.org/conda-forge/eelbrain]
 
-The recommended way to use Eelbrain is with Continuum Analytics' https://www.anaconda.com/download[Anaconda], using a dedicated https://conda.io/docs/user-guide/tasks/manage-environments.html[Conda environment].
-
-TIP: For faster environment management, replace `conda` with link:https://github.com/mamba-org/mamba#readme[`mamba`]
-
 toc::[]
 
-== Installing the release version
+== Install a release version
 
-This will create a `conda` environment with all the necessary components installed.
-
-NOTE: See link:Trouble-shooting#MNE-GUI-problems[Trouble-shooting] advice
+For basic installation instructions see: https://eelbrain.readthedocs.io/en/stable/installing.html[Installing Eelbrain]
 
 === Through a command-line
 
@@ -75,7 +69,7 @@ In order to use the environment:
 * Eelbrain provides functions to interface with R if http://rpy.sourceforge.net[rpy2] is installed.
 * A working http://www.latex-project.org/[LaTeX] installation enables exporting tables as pdf.
 
-== Updating
+== Update an existing installation
 
 To update Eelbrain in an existing environment, run
 
@@ -91,29 +85,28 @@ Or for installing a specific version:
 $ conda install -c conda-forge eelbrain=0.29
 ----
 
-== Making your analysis future-proof
-
-Newer version of Eelbrain support files generated with previous versions. However, running the same code with different versions can lead to slightly different results. This does not just apply to Eelbrain, but equally to the libraries it relies on like NumPy and MNE-Python, and happens for example when underlying implementations change, which can lead to different rounding errors. These changes should be very small, but they can sometimes change a p-value slightly, so it might be undesirable when revisiting at a previously finished analysis. In order to be able to replicate results exactly in the future, it might be useful to keep a https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#building-identical-conda-environments[record] of the environment with which the analysis was done. 
 
 
-== Pre-release versions
+== Install a pre-release version
+
+=== Alpha/Beta releases
 
 Sometimes pre-release versions are available with new or experimental features (check the version number in the badge at the top of this page). These pre-releases can be installed by including the `conda-forge/label/eelbrain_dev` channel. To create a new environment with a specific version, use for example:
 
 [source,bash]
 ----
-$ conda create -n eelpre -c conda-forge/label/eelbrain_dev -c conda-forge "eelbrain = 0.36a0"
+$ mamba create -n eelpre -c conda-forge/label/eelbrain_dev "eelbrain = 0.40b1"
 ----
 
-To update, install into an existing environment:
+Or, install into an existing environment:
 
 [source,bash]
 ----
-$ conda install -c conda-forge/label/eelbrain_dev -c conda-forge "eelbrain = 0.38a4"
+$ mamba install -c conda-forge/label/eelbrain_dev "eelbrain = 0.40b1"
 ----
 
 
-== A branch from GitHub
+=== A branch from GitHub
 
 Download the environment file and create the `eeldev` conda environment:
 
@@ -130,11 +123,11 @@ Activate the environment:
 $ conda activate eeldev
 ----
 
-Install the relevant development branch into the environment. If installing a specific branch, replace "master" with the branch name:
+Install the relevant development branch into the environment. If installing a specific branch, replace "main" with the branch name:
 
 [source,bash]
 ----
-$ pip install https://github.com/christianbrodbeck/Eelbrain/archive/master.zip
+$ pip install https://github.com/christianbrodbeck/Eelbrain/archive/main.zip
 ----
 
 ____
@@ -146,7 +139,7 @@ $ xcode-select --install
 ----
 ____
 
-== Git repository for development
+=== Git repository for development
 
 On the https://github.com/christianbrodbeck/Eelbrain[Eelbrain GitHub site], create a fork of Eelbrain by clicking the `Fork` button. Clone your fork to your local computer (execute this command from the directory in which you want the Eelbrain source folder to be located):
 
