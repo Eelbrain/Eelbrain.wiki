@@ -177,3 +177,29 @@ Tests that involve GUIs also need to be run with a framework build; in order to 
 ----
 $ ./fix-bin pytest
 ----
+
+== Install for Development
+
+The Eelbrain repository contains an environment file with all dependencies required for development, testing etc.
+ After cloning the repository, and moving the working directory to the repository, use:
+
+[source,bash]
+----
+$ mamba env create --file=env-dev.yml
+----
+
+Activate the environment:
+
+[source,bash]
+----
+$ mamba activate eeldev
+----
+
+Then, to install Eelbrain in development mode (i.e., changes to Python source files will be reflected in the install), use: 
+
+[source,bash]
+----
+(eeldev) $ pip install -e .
+----
+
+This command will also recompile Python source files if any changes are detected.
