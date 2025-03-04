@@ -139,46 +139,18 @@ $ xcode-select --install
 ----
 ____
 
-=== Git repository for development
 
-On the https://github.com/christianbrodbeck/Eelbrain[Eelbrain GitHub site], create a fork of Eelbrain by clicking the `Fork` button. Clone your fork to your local computer (execute this command from the directory in which you want the Eelbrain source folder to be located):
+== Install for Development
+
+On the https://github.com/christianbrodbeck/Eelbrain[Eelbrain GitHub site], create a fork of Eelbrain by clicking the `Fork` button.
+Clone your fork to your local computer (see the green "<> Code" button on the GitHub repository page).
+For example, if using git from the commandline,
+this command clones the repository into the current working directory:
 
 [source,bash]
 ----
 $ git clone https://github.com/<username>/Eelbrain.git
 ----
-
-Changing into the new `Eelbrain` folder and generate the development environment:
-
-[source,bash]
-----
-$ cd Eelbrain
-$ conda env create --file=env-dev.yml
-----
-
-Activate the environment, then install Eelbrain into it with
-
-[source,bash]
-----
-$ conda activate eeldev
-$ pip install -e .
-----
-
-MacOS only: patch the `$ eelbrain` command to use the framework build of Python
-
-[source,bash]
-----
-$ ./fix-bin
-----
-
-Tests that involve GUIs also need to be run with a framework build; in order to do that, also patch `pytest` with
-
-[source,bash]
-----
-$ ./fix-bin pytest
-----
-
-== Install for Development
 
 The Eelbrain repository contains an environment file with all dependencies required for development, testing etc.
  After cloning the repository, and moving the working directory to the repository, use:
@@ -203,3 +175,19 @@ Then, to install Eelbrain in development mode (i.e., changes to Python source fi
 ----
 
 This command will also recompile Python source files if any changes are detected.
+
+=== MacOS only
+In order to open Eelbrain GUIs,
+you may need to patch the `$ eelbrain` command to use the framework build of Python:
+
+[source,bash]
+----
+$ ./fix-bin
+----
+
+Tests that involve GUIs also need to be run with a framework build; in order to do that, also patch `pytest` with
+
+[source,bash]
+----
+$ ./fix-bin pytest
+----
