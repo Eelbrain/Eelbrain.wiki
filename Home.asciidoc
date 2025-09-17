@@ -3,7 +3,6 @@
 == Summary pages
 
 * link:Installing[Installing Eelbrain]
-* link:Using-in-Notebooks[Using Eelbrain in Jupyter Notebooks]
 * link:MNE-Pipeline[MNE Pipeline]
 * link:Trouble-shooting[Trouble-shooting]
 
