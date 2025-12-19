@@ -112,7 +112,7 @@ Download the environment file and create the `eeldev` conda environment:
 
 [source,bash]
 ----
-$ curl -O https://raw.githubusercontent.com/christianbrodbeck/Eelbrain/main/env-dev.yml
+$ curl -O https://raw.githubusercontent.com/Eelbrain/Eelbrain/main/env-dev.yml
 $ mamba env create --file=env-dev.yml
 ----
 
@@ -127,7 +127,7 @@ Install the relevant development branch into the environment. If installing a sp
 
 [source,bash]
 ----
-$ pip install https://github.com/christianbrodbeck/Eelbrain/archive/main.zip
+$ pip install https://github.com/Eelbrain/Eelbrain/archive/main.zip
 ----
 
 ____
@@ -142,7 +142,7 @@ ____
 
 == Install for Development
 
-On the https://github.com/christianbrodbeck/Eelbrain[Eelbrain GitHub site], create a fork of Eelbrain by clicking the `Fork` button.
+On the https://github.com/Eelbrain/Eelbrain[Eelbrain GitHub site], create a fork of Eelbrain by clicking the `Fork` button.
 Clone your fork to your local computer (see the green "<> Code" button on the GitHub repository page).
 For example, if using git from the commandline,
 this command clones the repository into the current working directory:
